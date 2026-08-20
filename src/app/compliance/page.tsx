@@ -1,0 +1,2 @@
+import { AppShell } from "@/components/app-shell";
+export default function Compliance(){return <AppShell><main className="page"><div className="page-title"><div><h1>Compliance</h1><p>Review vendor documents that need attention.</p></div></div><div className="panel notice"><strong>3 documents need attention</strong><p>Connect Supabase Storage to upload, review, and track private vendor documents.</p></div></main></AppShell>}
